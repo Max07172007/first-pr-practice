@@ -7,3 +7,7 @@ def test_counts_simple_sentence():
 
 def test_counts_single_word():
     assert count_words("hello") == 1
+
+
+def test_counts_empty_string():
+    assert count_words("") == 0
